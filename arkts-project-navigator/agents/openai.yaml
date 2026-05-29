@@ -1,0 +1,4 @@
+interface:
+  display_name: "ArkTS Project Navigator"
+  short_description: "Understand large ArkTS projects before safe iteration"
+  default_prompt: "Use $arkts-project-navigator to map this ArkTS project, identify the change path, and modify it only once confidence is high."
